@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sewa Embun Blower | Pekanbaru</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        :root {
+            --neon-purple: #d900ff;
+            --neon-purple-dark: #9900cc;
+            --bg-dark: #0f0f1a;
+            --card-bg: rgba(26, 26, 46, 0.85);
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            padding: 50px 20px;
+            text-align: center;
+            border-bottom: 2px solid var(--neon-purple);
+            box-shadow: 0 0 30px var(--neon-purple), inset 0 0 20px rgba(217, 0, 255, 0.1);
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+            color: #ffffff;
+            text-shadow: 0 0 10px var(--neon-purple), 0 0 20px var(--neon-purple), 0 0 40px var(--neon-purple);
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #d8d8d8;
+        }
+
+        section {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 1.8rem;
+            color: var(--neon-purple);
+            margin-bottom: 30px;
+            text-shadow: 0 0 8px var(--neon-purple);
+        }
+
+        .about-box {
+            background: var(--card-bg);
+            padding: 35px;
+            border-radius: 16px;
+            border: 1px solid var(--neon-purple);
+            box-shadow: 0 0 15px rgba(217, 0, 255, 0.3);
+            text-align: center;
+            font-size: 1.05rem;
+            backdrop-filter: blur(4px);
+        }
+
+        .price-box {
+            background: var(--card-bg);
+            padding: 35px;
+            border-radius: 16px;
+            border: 1px solid var(--neon-purple);
+            box-shadow: 0 0 15px rgba(217, 0, 255, 0.3);
+            backdrop-filter: blur(4px);
+        }
+
+        .note {
+            background: rgba(217, 0, 255, 0.1);
+            border-left: 4px solid var(--neon-purple);
+            padding: 15px;
+            border-radius: 6px;
+            margin-bottom: 25px;
+            font-weight: 500;
+            color: #f0c8ff;
+        }
+
+        .price-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 14px 18px;
+            border-bottom: 1px solid rgba(217, 0, 255, 0.2);
+            font-size: 1.05rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border-radius: 8px;
+        }
+        .price-item:hover {
+            background: rgba(217, 0, 255, 0.2);
+            transform: translateX(5px);
+        }
+
+        .price-item span:last-child {
+            font-weight: 700;
+            color: var(--neon-purple);
+            text-shadow: 0 0 5px var(--neon-purple);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid rgba(217, 0, 255, 0.3);
+            box-shadow: 0 0 10px rgba(217, 0, 255, 0.15);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            backdrop-filter: blur(4px);
+        }
+
+        .gallery-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0 25px rgba(217, 0, 255, 0.4);
+        }
+
+        .gallery-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .gallery-card p {
+            padding: 15px;
+            text-align: center;
+            color: #d8d8d8;
+            font-size: 0.95rem;
+        }
+
+        .contact-box {
+            background: linear-gradient(135deg, rgba(26, 26, 46, 0.9), rgba(46, 26, 71, 0.9));
+            padding: 45px;
+            border-radius: 16px;
+            border: 2px solid var(--neon-purple);
+            box-shadow: 0 0 25px var(--neon-purple), inset 0 0 15px rgba(217, 0, 255, 0.1);
+            text-align: center;
+            backdrop-filter: blur(4px);
+        }
+
+        .contact-box h2 {
+            color: #ffffff;
+        }
+
+        .phone-number {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--neon-purple);
+            text-shadow: 0 0 10px var(--neon-purple), 0 0 20px var(--neon-purple);
+            margin: 15px 0;
+        }
+
+        .whatsapp-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #25d366, #128c7e);
+            color: white;
+            padding: 15px 35px;
+            border-radius: 50px;
+            font-weight: 700;
+            text-decoration: none;
+            font-size: 1.1rem;
+            margin-top: 20px;
+            box-shadow: 0 0 15px rgba(37, 211, 102, 0.4);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .whatsapp-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 25px rgba(37, 211, 102, 0.6);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #aaa;
+            font-size: 0.9rem;
+            border-top: 1px solid rgba(217, 0, 255, 0.2);
+            background: rgba(15, 15, 26, 0.6);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🌬️ SEWA EMBUN BLOWER</h1>
+    <p>Solusi Sejuk untuk Acara & Hajatan Anda — Pekanbaru & Sekitarnya</p>
+</header>
+
+<section>
+    <h2>✨ Tentang Kami</h2>
+    <div class="about-box">
+        <p>Kami menyediakan jasa sewa Embun Blower berkualitas untuk pernikahan, pengajian, hajatan, dan kegiatan luar ruangan lainnya. Unit kami terawat bersih, siap mendinginkan suasana acara Anda. Makin banyak disewa, makin hemat harganya! 🙏</p>
+    </div>
+</section>
+
+<section>
+    <h2>💰 Daftar Harga Sewa 2026<br><small style="font-size:1rem;">👉 Klik harga untuk langsung pesan!</small></h2>
+    <div class="price-box">
+        <p class="note">💡 Makin banyak yang disewa, makin murah!</p>
+        <p style="margin-bottom:20px; color:#ccc;">Harga dasar: Rp 100.000/unit + Rp 100.000 (biaya transport/lokasi)</p>
+        
+        <a href="https://wa.me/628127656326?text=Assalamu'alaikum%20kk%2C%20saya%20mau%20pesan%20sewa%20Embun%20Blower%201%20unit%20dengan%20harga%20Rp%20200.000" target="_blank" style="text-decoration:none; color:white;">
+            <div class="price-item">
+                <span>1 Unit</span>
+                <span>Rp 200.000</span>
+            </div>
+        </a>
+        <a href="https://wa.me/628127656326?text=Assalamu'alaikum%20kk%2C%20saya%20mau%20pesan%20sewa%20Embun%20Blower%202%20unit%20dengan%20harga%20Rp%20300.000" target="_blank" style="text-decoration:none; color:white;">
+            <div class="price-item">
+                <span>2 Unit</span>
+                <span>Rp 300.000</span>
+            </div>
+        </a>
+        <a href="https://wa.me/628127656326?text=Assalamu'alaikum%20kk%2C%20saya%20mau%20pesan%20sewa%20Embun%20Blower%203%20unit%20dengan%20harga%20Rp%20400.000" target="_blank" style="text-decoration:none; color:white;">
+            <div class="price-item">
+                <span>3 Unit</span>
+                <span>Rp 400.000</span>
+            </div>
+        </a>
+        <a href="https://wa.me/628127656326?text=Assalamu'alaikum%20kk%2C%20saya%20mau%20pesan%20sewa%20Embun%20Blower%206%20unit%20dengan%20harga%20Rp%20700.000" target="_blank" style="text-decoration:none; color:white;">
+            <div class="price-item">
+                <span>6 Unit</span>
+                <span>Rp 700.000</span>
+            </div>
+        </a>
+        <a href="https://wa.me/628127656326?text=Assalamu'alaikum%20kk%2C%20saya%20mau%20pesan%20sewa%20Embun%20Blower%208%20unit%20dengan%20harga%20Rp%20900.000" target="_blank" style="text-decoration:none; color:white;">
+            <div class="price-item">
+                <span>8 Unit</span>
+                <span>Rp 900.000</span>
+            </div>
+        </a>
+    </div>
+</section>
+
+<section>
+    <h2>📸 Galeri Unit Kami</h2>
+    <div class="gallery-grid">
+        <div class="gallery-card">
+            <img src="https://i.imgur.com/9sZQrL7.jpg" alt="Embun Blower">
+            <p>Barisan unit siap pakai</p>
+        </div>
+        <div class="gallery-card">
+            <img src="https://i.imgur.com/8hDfKpT.jpg" alt="Embun Blower">
+            <p>Koleksi lengkap tersedia</p>
+        </div>
+        <div class="gallery-card">
+            <img src="https://i.imgur.com/7bXvNcA.jpg" alt="Embun Blower">
+            <p>Kondisi terawat & bersih</p>
+        </div>
+        <div class="gallery-card">
+            <img src="https://i.imgur.com/6aWzQpR.jpg" alt="Embun Blower">
+            <p>Siap untuk acara besar</p>
+        </div>
+        <div class="gallery-card">
+            <img src="https://i.imgur.com/5sDfKpT.jpg" alt="Embun Blower">
+            <p>Layanan antar ke lokasi</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="contact-box">
+        <h2>📞 Ingin Pesan?</h2>
+        <p>Hubungi Admin Kami Sekarang</p>
+        <div class="phone-number">0812-7656-326</div>
+        <p>Atau klik tombol di bawah untuk pesan via WhatsApp</p>
+        <a href="https://wa.me/628127656326" target="_blank" class="whatsapp-btn">💬 Pesan Lewat WhatsApp</a>
+    </div>
+</section>
+
+<footer>
+    &copy; 2026 Sewa Embun Blower Pekanbaru | Semua Hak Dilindungi
+</footer>
+
+</body>
+</html>
